@@ -1,0 +1,30 @@
+# Train data nặng (không cần để reproduce kết quả)
+data_5b/train/negative/
+data_5b/train/positive/
+
+# Report versions cũ
+hw5b_report_v2.docx
+hw5b_report_v3.docx
+hw5b_report_v4.docx
+hw5b_report_v5.docx
+hw5b_report.docx
+hw5_report_final.docx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# MATLAB temp
+*.asv
+
+# LabelingProject (MATLAB internal)
+LabelingProject/
+LabelingProject_face/
+LabelingProject_val/
+
+# Background street images (không cần thiết cho repo)
+bg_street/
+
+# Archive
+archive/
